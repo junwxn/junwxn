@@ -1,25 +1,14 @@
-# Helloooooooo, I'm Jun Wen
+# Hi, I'm Jun Wen 👋
 
-<div align="center">
+**Game development · Graphics & rendering · C/C++**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=500&lines=Year+1+RTIS+Student+%40+DigiPen+SG;Game+Dev+%7C+Graphics+Enthusiast;Building+cool+things+with+C%2FC%2B%2B)](https://git.io/typing-svg)
+I study Real-Time Interactive Simulation at DigiPen Institute of Technology Singapore. I enjoy building games from scratch and exploring how pixels come to life through real-time rendering.
 
-</div>
+## What I'm exploring
 
-## About Me
-
-```cpp
-struct JunWen {
-    const char* school     = "DigiPen Institute of Technology Singapore";
-    const char* program    = "Real-Time Interactive Simulation (RTIS)";
-    int         year       = 1;
-    const char* interests[3] = { "Game Engines", "Graphics & Rendering", "C/C++" };
-};
-```
-
-- Passionate about **game development** and building things from scratch
-- Fascinated by **real-time rendering** and how pixels come to life
-- Currently levelling up my **C/C++** and low-level programming skills
+- Game engines and low-level programming
+- Real-time graphics and rendering
+- Building games with C and C++
 
 ## Tech Stack
 
@@ -61,15 +50,6 @@ struct JunWen {
 </tr>
 </table>
 
-## GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats-ten-taupe-12.vercel.app/api?username=junwxn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" />
-<img height="180em" src="https://github-readme-stats-ten-taupe-12.vercel.app/api/top-langs/?username=junwxn&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
-
-</div>
-
 ## Let's Connect
 
 <div align="center">
@@ -79,12 +59,3 @@ struct JunWen {
 
 </div>
 
-<div align="center">
-
-![Snake animation](https://raw.githubusercontent.com/junwxn/junwxn/output/github-snake-dark.svg)
-
-</div>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=junwxn&color=58A6FF&style=flat-square" alt="Profile views" />
-</div>
